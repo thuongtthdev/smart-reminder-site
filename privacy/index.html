@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Chính sách quyền riêng tư – Smart Reminder</title>
+<title>Chính sách quyền riêng tư – Nhắc Chuỗi</title>
 <link rel="stylesheet" href="../style.css">
 <link rel="alternate" hreflang="en" href="en.html">
 </head>
@@ -11,9 +11,9 @@
 <main>
 <p class="lang"><a href="en.html" hreflang="en">English</a></p>
 <h1>Chính sách quyền riêng tư</h1>
-<p class="meta">Smart Reminder · Có hiệu lực từ ngày 29/11/2026</p>
+<p class="meta">Nhắc Chuỗi · Có hiệu lực từ ngày 01/12/2026</p>
 
-<p>Smart Reminder là ứng dụng nhắc việc theo giờ, theo địa điểm và theo chuỗi việc. Ứng dụng được thiết kế để chạy trên máy của bạn: không cần tài khoản, không có máy chủ riêng, và mọi việc, địa điểm, lịch sử nhắc của bạn chỉ được lưu trên máy.</p>
+<p>Nhắc Chuỗi là ứng dụng nhắc việc theo chuỗi: xong việc này mới nhắc việc tiếp theo, theo giờ hoặc theo địa điểm. Ứng dụng được thiết kế để chạy trên máy của bạn: không cần tài khoản, không có máy chủ riêng, và mọi việc, địa điểm, lịch sử nhắc của bạn chỉ được lưu trên máy.</p>
 <p>Trang này nói rõ dữ liệu nào ở lại trên máy, dữ liệu nào rời khỏi máy, và vì sao.</p>
 
 <h2>1. Dữ liệu chỉ lưu trên máy của bạn</h2>
@@ -26,7 +26,7 @@
 <p>Chúng tôi không nhận, không xem và không sao lưu những dữ liệu này. Giọng đọc tên việc dùng bộ đọc văn bản có sẵn của hệ điều hành trên máy.</p>
 
 <h2>2. Dữ liệu rời khỏi máy</h2>
-<p>Có ba trường hợp ứng dụng gửi dữ liệu ra ngoài:</p>
+<p>Có năm trường hợp ứng dụng gửi dữ liệu ra ngoài:</p>
 
 <h3>2.1. Gợi ý tên khi bạn chọn điểm trên bản đồ</h3>
 <p>Khi bạn ghim một điểm trên bản đồ, ứng dụng gửi <strong>toạ độ của điểm đó</strong> tới dịch vụ bản đồ của hệ điều hành (Apple trên iPhone, Google trên Android) để lấy địa chỉ và gợi ý tên. Việc này chỉ xảy ra khi bạn chọn điểm trên bản đồ; lưu vị trí hiện tại không gửi gì. Dữ liệu này được xử lý theo chính sách của <a href="https://www.apple.com/legal/privacy/">Apple</a> hoặc <a href="https://policies.google.com/privacy">Google</a>.</p>
@@ -37,6 +37,14 @@
 <h3>2.3. Báo lỗi khi ứng dụng gặp sự cố</h3>
 <p>Khi ứng dụng bị lỗi, một báo cáo kỹ thuật được gửi tới <a href="https://sentry.io/privacy/">Sentry</a> (máy chủ tại Hoa Kỳ) để chúng tôi sửa lỗi. Báo cáo gồm: loại lỗi và vị trí trong mã nguồn, mã lỗi, phiên bản ứng dụng, đời máy và phiên bản hệ điều hành.</p>
 <p>Trước khi gửi, ứng dụng <strong>tự lọc bỏ</strong> tên việc, tên địa điểm, toạ độ, tên thiết bị và mọi thông tin định danh. Sentry được cấu hình không lưu địa chỉ IP. Báo cáo không gắn với bạn và không dùng để theo dõi hay quảng cáo. Sentry lưu báo cáo trong thời hạn có giới hạn rồi tự xoá.</p>
+
+<h3>2.4. Quảng cáo</h3>
+<p>Ứng dụng miễn phí và hiển thị quảng cáo của <a href="https://policies.google.com/technologies/ads">Google AdMob</a> (banner ở màn Công việc và Lịch sử, và đôi khi một quảng cáo toàn màn hình trước khi mở bản đồ chọn địa điểm). Mọi quảng cáo đều <strong>không cá nhân hoá</strong>: ứng dụng không gửi cho AdMob tên việc, địa điểm, toạ độ hay bất kỳ nội dung nào bạn nhập, và không xin quyền theo dõi trên iPhone.</p>
+<p>Để hiển thị và đo quảng cáo, SDK của AdMob tự thu: một mã thiết bị của SDK (không phải mã quảng cáo IDFA), địa chỉ IP (suy ra vị trí gần đúng), lượt hiển thị và lượt bấm quảng cáo, đời máy, phiên bản hệ điều hành và số liệu hiệu năng. Dữ liệu này không gắn với danh tính của bạn. Ở EU, Vương quốc Anh và những nơi luật yêu cầu, ứng dụng hỏi ý kiến bạn trước khi tải quảng cáo.</p>
+
+<h3>2.5. Thống kê sử dụng</h3>
+<p>Ứng dụng dùng <a href="https://firebase.google.com/support/privacy">Firebase Analytics</a> (Google) để biết tính năng nào được dùng, ví dụ "đã tạo một việc" hay "đã bấm Hoàn thành", cùng tên màn hình. Sự kiện <strong>không chứa</strong> tên việc, giờ nhắc, địa điểm hay mã nào của việc. Firebase nhận thêm mã cài đặt ứng dụng, đời máy, phiên bản hệ điều hành và địa chỉ IP. Firebase được cấu hình không dùng dữ liệu cho quảng cáo.</p>
+<p>Ở EU và Vương quốc Anh, thống kê chỉ bật khi bạn đồng ý; bạn có thể đổi ý bất cứ lúc nào ở Cài đặt → Trợ giúp → "Tuỳ chọn quyền riêng tư", và ứng dụng ngừng gửi ngay.</p>
 
 <h2>3. Quyền ứng dụng xin</h2>
 <ul>
@@ -49,14 +57,14 @@
 
 <h2>4. Những điều chúng tôi không làm</h2>
 <ul>
-<li>Không bán, không cho thuê, không chia sẻ dữ liệu của bạn để quảng cáo.</li>
-<li>Không theo dõi bạn qua các ứng dụng hay trang web khác.</li>
+<li>Không bán, không cho thuê dữ liệu của bạn. Việc, địa điểm và lịch sử của bạn không bao giờ được gửi cho quảng cáo.</li>
+<li>Không theo dõi bạn qua các ứng dụng hay trang web khác, không dùng mã quảng cáo IDFA.</li>
 <li>Không yêu cầu tài khoản, email hay số điện thoại.</li>
-<li>Không có quảng cáo trong phiên bản này.</li>
+<li>Không có mua bán trong ứng dụng: mọi tính năng đều miễn phí.</li>
 </ul>
 
 <h2>5. Xoá dữ liệu</h2>
-<p>Vì dữ liệu chỉ nằm trên máy, gỡ ứng dụng sẽ xoá toàn bộ việc, địa điểm, lịch sử và cài đặt. Chúng tôi không giữ bản sao nào. Nếu muốn hỏi về báo cáo lỗi đã gửi, hãy liên hệ theo mục 7.</p>
+<p>Vì dữ liệu chỉ nằm trên máy, gỡ ứng dụng sẽ xoá toàn bộ việc, địa điểm, lịch sử và cài đặt. Chúng tôi không giữ bản sao nào. Dữ liệu quảng cáo và thống kê do Google giữ theo chính sách của Google và không gắn với danh tính của bạn. Nếu muốn hỏi về dữ liệu đã gửi, hãy liên hệ theo mục 7.</p>
 
 <h2>6. Trẻ em</h2>
 <p>Ứng dụng không nhắm tới trẻ em dưới 13 tuổi và không cố ý thu thập dữ liệu của trẻ em.</p>
